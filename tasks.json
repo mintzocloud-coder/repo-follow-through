@@ -1,0 +1,112 @@
+{
+    "tasks": [
+        {
+            "evidence": [
+                {
+                    "state": "success",
+                    "type": "ci_run",
+                    "url": "https://github.com/mintzocloud-coder/muse-invite-codes/actions/runs/36623544545"
+                },
+                {
+                    "state": "present",
+                    "type": "commit",
+                    "url": "https://github.com/mintzocloud-coder/muse-invite-codes/commit/3bcefd39780643e58320954e4e8429ae25ae2731"
+                }
+            ],
+            "id": "RFT-001",
+            "last_verified": "2026-11-16",
+            "repo": "mintzocloud-coder/muse-invite-codes",
+            "source": {
+                "promised_by": "Dhanasvi (for Harshal)",
+                "promised_on": "2026-11-14"
+            },
+            "title": "Invite-code page shows submitted codes (Pages deploy green)"
+        },
+        {
+            "evidence": [
+                {
+                    "state": "open",
+                    "type": "pr",
+                    "url": "https://github.com/mintzocloud-coder/muse-invite-codes/pull/66"
+                }
+            ],
+            "id": "RFT-002",
+            "last_verified": "2026-11-16",
+            "repo": "mintzocloud-coder/muse-invite-codes",
+            "source": {
+                "promised_by": "Dhanasvi (for Harshal)",
+                "promised_on": "2026-11-14"
+            },
+            "title": "Fix invite-code issue template so the label applies"
+        },
+        {
+            "blocker": "Waiting on Harshal's yes before posting the thank-you reply and closing duplicates.",
+            "evidence": [
+                {
+                    "state": "open",
+                    "type": "issue",
+                    "url": "https://github.com/mintzocloud-coder/muse-invite-codes/issues/65"
+                }
+            ],
+            "id": "RFT-003",
+            "last_verified": "2026-11-15",
+            "repo": "mintzocloud-coder/muse-invite-codes",
+            "source": {
+                "promised_by": "Dhanasvi (for Harshal)",
+                "promised_on": "2026-11-15"
+            },
+            "title": "Review referral invite-code submissions"
+        },
+        {
+            "evidence": [
+                {
+                    "state": "open",
+                    "type": "issue",
+                    "url": "https://github.com/mintzocloud-coder/muse-invite-codes/issues/64"
+                }
+            ],
+            "id": "RFT-004",
+            "last_verified": "2026-10-15",
+            "repo": "mintzocloud-coder/muse-invite-codes",
+            "source": {
+                "promised_by": "Dhanasvi (for Harshal)",
+                "promised_on": "2026-10-14"
+            },
+            "title": "Triage older invite-code issue NTNSMC"
+        },
+        {
+            "evidence": [
+                {
+                    "state": "open",
+                    "type": "issue",
+                    "url": "https://github.com/mintzocloud-coder/muse-invite-codes/issues/63"
+                }
+            ],
+            "id": "RFT-005",
+            "last_verified": "2026-11-16",
+            "repo": "mintzocloud-coder/muse-invite-codes",
+            "source": {
+                "promised_by": "Dhanasvi (for Harshal)",
+                "promised_on": "2026-11-15"
+            },
+            "title": "Triage invite-code issue 10I7XO"
+        },
+        {
+            "evidence": [
+                {
+                    "state": "present",
+                    "type": "commit",
+                    "url": "https://github.com/mintzocloud-coder/muse-invite-codes/commit/3bcefd39780643e58320954e4e8429ae25ae2731"
+                }
+            ],
+            "id": "RFT-006",
+            "last_verified": "2026-11-16",
+            "repo": "mintzocloud-coder/muse-invite-codes",
+            "source": {
+                "promised_by": "Dhanasvi (for Harshal)",
+                "promised_on": "2026-11-15"
+            },
+            "title": "Invite-code issue template file exists in the repo"
+        }
+    ]
+}

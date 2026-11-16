@@ -1,0 +1,7 @@
+# Secrets and local artefacts — never commit these.
+.env
+*.pem
+*.key
+*credentials*
+*secret*
+__pycache__/
